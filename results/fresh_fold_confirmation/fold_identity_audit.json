@@ -1,0 +1,108 @@
+{
+  "outer_random_state": 2027,
+  "inner_random_state": 2027,
+  "zero_inner_overlap_all_folds": true,
+  "exact_single_inner_oof_per_train_row": true,
+  "exact_single_outer_oof_per_row": true,
+  "outer_val_untouched_during_meta_fit": true,
+  "test_data_used": false,
+  "val_data_used": false,
+  "paired_C_minus_A": {
+    "pr_auc": {
+      "fold_diffs": [
+        0.0084,
+        -0.0059,
+        -0.0046,
+        -0.0053,
+        -0.0102
+      ],
+      "mean": -0.00352,
+      "std": 0.007,
+      "ci95": [
+        -0.01221,
+        0.00518
+      ],
+      "wins_losses": "+1/-4"
+    },
+    "f1": {
+      "fold_diffs": [
+        -0.0075,
+        0.0221,
+        0.0342,
+        0.0024,
+        -0.0047
+      ],
+      "mean": 0.00929,
+      "std": 0.01809,
+      "ci95": [
+        -0.01317,
+        0.03175
+      ],
+      "wins_losses": "+3/-2"
+    },
+    "roc_auc": {
+      "fold_diffs": [
+        0.0269,
+        0.0211,
+        0.0242,
+        0.0423,
+        0.0133
+      ],
+      "mean": 0.02557,
+      "std": 0.01066,
+      "ci95": [
+        0.01234,
+        0.03881
+      ],
+      "wins_losses": "+5/-0"
+    },
+    "mcc": {
+      "fold_diffs": [
+        -0.0128,
+        0.0183,
+        0.0339,
+        0.001,
+        -0.0073
+      ],
+      "mean": 0.0066,
+      "std": 0.01924,
+      "ci95": [
+        -0.01729,
+        0.03048
+      ],
+      "wins_losses": "+3/-2"
+    },
+    "precision": {
+      "fold_diffs": [
+        -0.065,
+        -0.0292,
+        0.0089,
+        -0.0154,
+        -0.0347
+      ],
+      "mean": -0.02708,
+      "std": 0.02707,
+      "ci95": [
+        -0.06069,
+        0.00654
+      ],
+      "wins_losses": "+1/-4"
+    },
+    "recall": {
+      "fold_diffs": [
+        0.029,
+        0.058,
+        0.058,
+        0.0145,
+        0.0147
+      ],
+      "mean": 0.03483,
+      "std": 0.02193,
+      "ci95": [
+        0.0076,
+        0.06206
+      ],
+      "wins_losses": "+5/-0"
+    }
+  }
+}

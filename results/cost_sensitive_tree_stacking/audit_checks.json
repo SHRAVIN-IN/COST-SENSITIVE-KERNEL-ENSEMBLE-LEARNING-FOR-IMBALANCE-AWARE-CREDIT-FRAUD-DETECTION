@@ -1,0 +1,36 @@
+{
+  "source_oof": "results\\fresh_fold_confirmation\\oof_predictions.csv",
+  "threshold_selection_strictly_out_of_fold": true,
+  "outer_val_labels_used_for_threshold": false,
+  "test_data_used": false,
+  "val_data_used": false,
+  "threshold_independent_metrics": {
+    "pr_auc": 0.8567038205194283,
+    "roc_auc": 0.9665384073822194,
+    "brier_score": 0.0004287339749398291,
+    "log_loss": 0.002923494961015885
+  },
+  "fold_thresholds": {
+    "Scenario_A": [
+      0.07,
+      0.07,
+      0.07,
+      0.07,
+      0.02
+    ],
+    "Scenario_B": [
+      0.04,
+      0.02,
+      0.02,
+      0.02,
+      0.02
+    ],
+    "Scenario_C": [
+      0.02,
+      0.02,
+      0.02,
+      0.02,
+      0.02
+    ]
+  }
+}

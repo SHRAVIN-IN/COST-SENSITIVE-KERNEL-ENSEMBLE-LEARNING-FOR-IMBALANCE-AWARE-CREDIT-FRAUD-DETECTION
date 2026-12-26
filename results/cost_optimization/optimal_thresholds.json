@@ -1,0 +1,47 @@
+{
+  "Scenario_A": {
+    "c_fn": 5,
+    "c_fp": 1,
+    "note": "Assumed experimental cost value (not real banking data).",
+    "optimal_threshold": 0.28,
+    "total_cost": 126.0,
+    "precision": 0.6086956521739131,
+    "recall": 0.7567567567567568,
+    "f1": 0.6746987951807228,
+    "mcc": 0.6780866768932203,
+    "tn": 42611,
+    "fp": 36,
+    "fn": 18,
+    "tp": 56
+  },
+  "Scenario_B": {
+    "c_fn": 10,
+    "c_fp": 1,
+    "note": "Assumed experimental cost value (not real banking data).",
+    "optimal_threshold": 0.28,
+    "total_cost": 216.0,
+    "precision": 0.6086956521739131,
+    "recall": 0.7567567567567568,
+    "f1": 0.6746987951807228,
+    "mcc": 0.6780866768932203,
+    "tn": 42611,
+    "fp": 36,
+    "fn": 18,
+    "tp": 56
+  },
+  "Scenario_C": {
+    "c_fn": 20,
+    "c_fp": 1,
+    "note": "Assumed experimental cost value (not real banking data).",
+    "optimal_threshold": 0.1,
+    "total_cost": 396.0,
+    "precision": 0.26359832635983266,
+    "recall": 0.8513513513513513,
+    "f1": 0.402555910543131,
+    "mcc": 0.4723426429004045,
+    "tn": 42471,
+    "fp": 176,
+    "fn": 11,
+    "tp": 63
+  }
+}

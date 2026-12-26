@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Environment / Secrets / OS / IDE
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / Logs
+*.log
+*.tmp
+
+# Raw & processed datasets (oversized / locked)
+data/raw/*
+data/processed/*
+data/processed/val.csv
+data/processed/test.csv
+
+# Previous independent holdout & old model artifacts
+results/independent_holdout/
+models/*.joblib
+!models/scaler.joblib
+
+# Keep final deployable model artifacts required by Streamlit
+!models/final_tree_stacking/
+!models/final_tree_stacking/*.joblib
+!models/final_tree_stacking/metadata.json
+
+# Exclude large intermediate OOF prediction CSVs
+results/hybrid_stacking/oof_predictions.csv
+results/stacking_ensemble/oof_predictions.csv
+results/fresh_fold_confirmation/oof_predictions.csv
+results/cost_sensitive_tree_stacking/pooled_predictions.csv
+results/final_test_predictions.csv

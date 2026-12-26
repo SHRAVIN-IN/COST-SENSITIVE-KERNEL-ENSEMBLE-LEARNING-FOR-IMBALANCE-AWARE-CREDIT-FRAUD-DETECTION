@@ -1,0 +1,7 @@
+{
+  "zero_inner_overlap_all_folds": true,
+  "exact_single_inner_oof_per_train_row": true,
+  "outer_val_untouched_during_meta_fit": true,
+  "test_data_used": false,
+  "val_data_used": false
+}

@@ -1,0 +1,8 @@
+{
+  "oof_rows": 199364,
+  "missing_values": 0,
+  "test_data_used": false,
+  "val_data_used": false,
+  "models_retrained": false,
+  "note_on_0_0256": "In TASK 023, +0.0256 was the mean fold-wise ROC-AUC difference of C_hybrid_selected minus A_random_forest (NOT B minus A)."
+}

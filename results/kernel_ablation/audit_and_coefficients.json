@@ -1,0 +1,60 @@
+{
+  "source_oof": "results\\hybrid_stacking\\oof_predictions.csv",
+  "test_data_used": false,
+  "val_data_used": false,
+  "scaler_fitted_fold_local_only": true,
+  "meta_model_coefficients_mean_standardized": {
+    "1_tree_only": {
+      "random_forest": 0.1223,
+      "extra_trees": 0.069,
+      "xgboost": 0.2745
+    },
+    "2_tree_plus_linear": {
+      "random_forest": 0.1069,
+      "extra_trees": 0.0797,
+      "xgboost": 0.2672,
+      "linear_svm": 0.0142
+    },
+    "3_tree_plus_rbf": {
+      "random_forest": 0.0949,
+      "extra_trees": 0.1055,
+      "xgboost": 0.2405,
+      "rbf_svm": 0.0423
+    },
+    "4_tree_plus_poly": {
+      "random_forest": 0.0824,
+      "extra_trees": 0.113,
+      "xgboost": 0.255,
+      "polynomial_svm": 0.0279
+    },
+    "5_tree_plus_all_kernels": {
+      "random_forest": 0.0679,
+      "extra_trees": 0.1447,
+      "xgboost": 0.2232,
+      "linear_svm": -0.0213,
+      "rbf_svm": 0.0412,
+      "polynomial_svm": 0.0399
+    },
+    "6a_tree_plus_lin_rbf": {
+      "random_forest": 0.0775,
+      "extra_trees": 0.1005,
+      "xgboost": 0.2457,
+      "linear_svm": 0.0206,
+      "rbf_svm": 0.0462
+    },
+    "6b_tree_plus_lin_poly": {
+      "random_forest": 0.0806,
+      "extra_trees": 0.1347,
+      "xgboost": 0.2424,
+      "linear_svm": -0.0245,
+      "polynomial_svm": 0.042
+    },
+    "6c_tree_plus_rbf_poly": {
+      "random_forest": 0.0744,
+      "extra_trees": 0.1066,
+      "xgboost": 0.2404,
+      "rbf_svm": 0.0445,
+      "polynomial_svm": 0.0291
+    }
+  }
+}

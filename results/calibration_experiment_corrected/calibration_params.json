@@ -1,0 +1,11 @@
+{
+  "method": "Bayes prior-shift correction (Saerens et al., 2002)",
+  "n_train": 199364,
+  "n_fraud_train": 344,
+  "pi_train": 0.0017254870488152324,
+  "subset_size": 30000,
+  "pi_subset": 0.011466666666666667,
+  "ratio_fraud_prior": 0.15047852169900283,
+  "fitted_on_validation": false,
+  "test_data_used": false
+}

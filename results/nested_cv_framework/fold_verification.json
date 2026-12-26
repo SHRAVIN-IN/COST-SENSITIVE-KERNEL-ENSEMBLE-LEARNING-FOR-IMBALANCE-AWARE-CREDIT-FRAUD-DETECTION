@@ -1,0 +1,88 @@
+{
+  "train_rows": 199364,
+  "train_fraud": 344,
+  "outer_splits": 5,
+  "inner_splits": 4,
+  "random_state": 42,
+  "all_rows_covered_once_in_outer_val": true,
+  "zero_overlap_all_outer_and_inner_folds": true,
+  "outer_folds": [
+    {
+      "outer_fold": 1,
+      "train_size": 159491,
+      "train_fraud": 275,
+      "val_size": 39873,
+      "val_fraud": 69,
+      "outer_overlap": 0,
+      "max_inner_overlap_incl_outer_val": 0
+    },
+    {
+      "outer_fold": 2,
+      "train_size": 159491,
+      "train_fraud": 275,
+      "val_size": 39873,
+      "val_fraud": 69,
+      "outer_overlap": 0,
+      "max_inner_overlap_incl_outer_val": 0
+    },
+    {
+      "outer_fold": 3,
+      "train_size": 159491,
+      "train_fraud": 275,
+      "val_size": 39873,
+      "val_fraud": 69,
+      "outer_overlap": 0,
+      "max_inner_overlap_incl_outer_val": 0
+    },
+    {
+      "outer_fold": 4,
+      "train_size": 159491,
+      "train_fraud": 275,
+      "val_size": 39873,
+      "val_fraud": 69,
+      "outer_overlap": 0,
+      "max_inner_overlap_incl_outer_val": 0
+    },
+    {
+      "outer_fold": 5,
+      "train_size": 159492,
+      "train_fraud": 276,
+      "val_size": 39872,
+      "val_fraud": 68,
+      "outer_overlap": 0,
+      "max_inner_overlap_incl_outer_val": 0
+    }
+  ],
+  "candidate_models": {
+    "random_forest": {
+      "available": true,
+      "note": "ready"
+    },
+    "extra_trees": {
+      "available": true,
+      "note": "ready"
+    },
+    "linear_svm": {
+      "available": true,
+      "note": "ready"
+    },
+    "rbf_svm": {
+      "available": true,
+      "note": "ready"
+    },
+    "polynomial_svm": {
+      "available": true,
+      "note": "ready"
+    },
+    "balanced_random_forest": {
+      "available": true,
+      "note": "ready"
+    },
+    "xgboost": {
+      "available": true,
+      "note": "ready"
+    }
+  },
+  "test_data_used": false,
+  "val_data_used": false
+}

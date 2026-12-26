@@ -1,0 +1,102 @@
+{
+  "architecture": "Random Forest + Extra Trees + XGBoost -> Unstandardized Logistic Regression",
+  "base_models": [
+    "random_forest",
+    "extra_trees",
+    "xgboost"
+  ],
+  "feature_order": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "scaled_columns_by_existing_scaler": [
+    "Time",
+    "Amount"
+  ],
+  "scaler_path": "models/scaler.joblib",
+  "base_configs": {
+    "random_forest": {
+      "n_estimators": 200,
+      "class_weight": "balanced_subsample",
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "extra_trees": {
+      "n_estimators": 200,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample",
+      "random_state": 42,
+      "n_jobs": -1
+    },
+    "xgboost": {
+      "n_estimators": 250,
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "scale_pos_weight": 578.5465,
+      "eval_metric": "logloss",
+      "random_state": 42,
+      "n_jobs": -1
+    }
+  },
+  "meta_config": {
+    "model": "LogisticRegression",
+    "C": 1.0,
+    "max_iter": 1000,
+    "random_state": 42,
+    "standardized": false
+  },
+  "global_thresholds": {
+    "default_0_50": 0.5,
+    "Scenario_A": 0.07,
+    "Scenario_B": 0.02,
+    "Scenario_C": 0.02,
+    "max_f1": 0.32
+  },
+  "recommended_default_threshold": 0.07,
+  "train_rows": 199364,
+  "train_fraud": 344,
+  "oof_generation_time_sec": 272.33,
+  "full_fit_times_sec": {
+    "random_forest": 51.9,
+    "extra_trees": 7.8,
+    "xgboost": 2.89
+  },
+  "reload_verification": {
+    "passed": true,
+    "max_abs_diff": 0.0,
+    "sample_rows": 50
+  },
+  "note": "Thresholds selected from training-only OOF predictions (not an independent test evaluation). Costs are assumed experimental values.",
+  "test_data_used": false,
+  "val_data_used": false
+}
